@@ -1,0 +1,19 @@
+{
+  "apiVersion": "0.1.0",
+  "generatorVersion": "7.24.0",
+  "id": "java",
+  "language": "Java",
+  "generator": "java",
+  "stability": "stable",
+  "repository": "JustinBStrong/agent-push-kit-java",
+  "properties": {
+    "groupId": "com.agentpushkit",
+    "artifactId": "agent-push-kit-java",
+    "artifactVersion": "0.1.0",
+    "invokerPackage": "com.agentpushkit.client",
+    "apiPackage": "com.agentpushkit.client.api",
+    "modelPackage": "com.agentpushkit.client.model",
+    "library": "native",
+    "licenseName": "MIT"
+  }
+}
